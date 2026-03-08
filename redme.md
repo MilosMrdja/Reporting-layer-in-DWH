@@ -2,6 +2,12 @@
 
 The project uses four schemas: public, staging, dwh, and marts. I applied a Kimball-style star schema architecture for this CRM problem, which allowed me to explore and apply key data warehousing concepts such as facts, dimensions, surrogate keys, and conformed dimensions.
 
+## Setup
+
+The script provided can be copied and executed in its entirety. It is important to note that you must first create a local database and then run the script within that database.
+
+Note: The solution could have been divided into multiple scripts to improve modularity and readability, but I chose to keep everything in a single script because it makes it simpler to demonstrate and explain how to run the solution.
+
 # Public Schema
 
 The public schema contains the raw source data. For this project, I created raw tables (raw_customers, raw_subscriptions, raw_transactions) and populated them with dummy data. This approach made it easier to test the pipeline logic and validate results during development.
